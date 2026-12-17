@@ -1,0 +1,8 @@
+<h1>Error {{status}}</h1>
+<p>{{message}}</p>
+{{#if details}}
+  <ul>
+    {{#each details}}<li><strong>{{field}}</strong>: {{message}}</li>{{/each}}
+  </ul>
+{{/if}}
+<p><a href="/services">← Volver a los servicios</a></p>

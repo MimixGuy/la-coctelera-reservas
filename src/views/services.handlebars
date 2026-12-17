@@ -1,0 +1,51 @@
+<h1>Servicios</h1>
+
+<form class="filtros" method="get" action="/services">
+  <label>Categoría
+    <select name="category">
+      <option value="">Todas</option>
+      {{#each categories}}
+        <option value="{{this}}" {{#if (eq this ../filters.category)}}selected{{/if}}>{{categoria this}}</option>
+      {{/each}}
+    </select>
+  </label>
+  <label>Disponibilidad
+    <select name="available">
+      <option value="">Todas</option>
+      <option value="true" {{#if (eq filters.available "true")}}selected{{/if}}>Disponibles</option>
+      <option value="false" {{#if (eq filters.available "false")}}selected{{/if}}>No disponibles</option>
+    </select>
+  </label>
+  <label>Precio
+    <select name="sort">
+      <option value="">Sin ordenar</option>
+      <option value="asc" {{#if (eq filters.sort "asc")}}selected{{/if}}>De menor a mayor</option>
+      <option value="desc" {{#if (eq filters.sort "desc")}}selected{{/if}}>De mayor a menor</option>
+    </select>
+  </label>
+  <label>Buscar
+    <input name="search" value="{{filters.search}}" placeholder="Nombre del servicio">
+  </label>
+  <button type="submit">Filtrar</button>
+</form>
+
+<p class="resumen">{{totalDocs}} servicios · página {{page}} de {{totalPages}}</p>
+
+<ul class="lista">
+  {{#each services}}
+    <li class="tarjeta">
+      <h2>{{title}}</h2>
+      <p>{{description}}</p>
+      <p>{{categoria category}} · {{duracion durationMinutes}} · <strong>{{euros price}}</strong></p>
+      <span class="estado {{#if available}}ok{{else}}no{{/if}}">{{#if available}}Disponible{{else}}No disponible{{/if}}</span>
+      <small>Código {{code}}</small>
+    </li>
+  {{else}}
+    <li class="vacio">No hay servicios con esos filtros.</li>
+  {{/each}}
+</ul>
+
+<nav class="paginas">
+  {{#if prevLink}}<a href="{{prevLink}}">← Anterior</a>{{/if}}
+  {{#if nextLink}}<a href="{{nextLink}}">Siguiente →</a>{{/if}}
+</nav>

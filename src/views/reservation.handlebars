@@ -1,0 +1,28 @@
+{{#with reservation}}
+  <h1>Reserva de {{customer.name}}</h1>
+  <p class="resumen">{{fecha date}} · <span class="estado {{status}}">{{estado status}}</span></p>
+  <p>{{customer.email}}{{#if customer.phone}} · {{customer.phone}}{{/if}}</p>
+  {{#if notes}}<p><em>{{notes}}</em></p>{{/if}}
+
+  <table class="tabla">
+    <thead>
+      <tr><th>Servicio</th><th>Precio</th><th>Cantidad</th><th>Subtotal</th></tr>
+    </thead>
+    <tbody>
+      {{#each services}}
+        <tr>
+          <td>{{#if service}}{{service.title}}{{else}}Servicio eliminado{{/if}}</td>
+          <td>{{euros service.price}}</td>
+          <td>{{quantity}}</td>
+          <td>{{euros subtotal}}</td>
+        </tr>
+      {{else}}
+        <tr><td colspan="4">La reserva todavía no tiene servicios.</td></tr>
+      {{/each}}
+    </tbody>
+    <tfoot>
+      <tr><td colspan="3">Total</td><td><strong>{{euros total}}</strong></td></tr>
+    </tfoot>
+  </table>
+{{/with}}
+<p><a href="/reservations">← Volver a las reservas</a></p>
