@@ -1,5 +1,5 @@
 import { z, objectId, paginationFields, notEmpty, NOT_EMPTY_MESSAGE } from './common.js';
-import { SERVICE_CATEGORIES } from '../models/service.model.js';
+import { SERVICE_CATEGORIES } from '../constants.js';
 
 const serviceFields = {
   title: z.string().trim().min(3).max(80),

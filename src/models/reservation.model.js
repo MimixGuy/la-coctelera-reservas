@@ -1,7 +1,6 @@
 import { Schema, model } from 'mongoose';
 import mongoosePaginate from 'mongoose-paginate-v2';
-
-export const RESERVATION_STATUSES = ['pendiente', 'confirmada', 'cancelada'];
+import { RESERVATION_STATUSES } from '../constants.js';
 
 // Cada línea guarda solo la referencia al servicio (ObjectId) y la cantidad, nunca el servicio completo.
 const reservedServiceSchema = new Schema(

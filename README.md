@@ -17,7 +17,7 @@ Entrega final de **Programación Backend I** (Coderhouse) · Alumno: Burai Vasy 
 
 ## Tecnologías
 
-Node.js 20+, Express 5, MongoDB Atlas, Mongoose 9, mongoose-paginate-v2, Zod 4, express-handlebars, Socket.io y dotenv.
+Node.js 22+, Express 5, MongoDB Atlas, Mongoose 9, mongoose-paginate-v2, Zod 4, express-handlebars, Socket.io y dotenv.
 
 ## Arquitectura en capas
 

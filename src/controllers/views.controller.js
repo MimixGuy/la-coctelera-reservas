@@ -1,7 +1,6 @@
 import { serviceService } from '../services/service.service.js';
 import { reservationService } from '../services/reservation.service.js';
-import { SERVICE_CATEGORIES } from '../models/service.model.js';
-import { RESERVATION_STATUSES } from '../models/reservation.model.js';
+import { SERVICE_CATEGORIES, RESERVATION_STATUSES } from '../constants.js';
 import { pageLink } from '../utils/pagination.js';
 
 const pages = (req, result) => ({

@@ -1,5 +1,5 @@
 import { z, objectId, paginationFields, notEmpty, NOT_EMPTY_MESSAGE } from './common.js';
-import { RESERVATION_STATUSES } from '../models/reservation.model.js';
+import { RESERVATION_STATUSES } from '../constants.js';
 
 const quantity = z.number().int().min(1).max(100);
 

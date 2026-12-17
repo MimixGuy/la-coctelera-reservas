@@ -1,7 +1,6 @@
 import { Schema, model } from 'mongoose';
 import mongoosePaginate from 'mongoose-paginate-v2';
-
-export const SERVICE_CATEGORIES = ['barra', 'personal', 'formacion', 'extras'];
+import { SERVICE_CATEGORIES } from '../constants.js';
 
 const serviceSchema = new Schema(
   {
