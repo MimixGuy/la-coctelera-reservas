@@ -34,7 +34,7 @@ src/
 ├── services/        Lógica de negocio y reglas (disponibilidad, totales, conflictos)
 ├── controllers/     Leen la petición validada, llaman a services y responden
 ├── routes/          Endpoints de la API y de las vistas
-├── validators/      Esquemas de Zod
+├── validations/     Esquemas de Zod
 ├── middlewares/     validate (Zod) y manejo centralizado de errores
 ├── sockets/         Socket.io (servicios en tiempo real)
 ├── views/           Plantillas de Handlebars

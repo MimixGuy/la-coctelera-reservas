@@ -1,6 +1,6 @@
 import { ZodError } from 'zod';
 import { serviceService } from '../services/service.service.js';
-import { serviceCreateSchema, serviceIdParams } from '../validators/service.schema.js';
+import { serviceCreateSchema, serviceIdParams } from '../validations/service.schema.js';
 import { zodDetails } from '../middlewares/errorHandler.js';
 
 let io = null;

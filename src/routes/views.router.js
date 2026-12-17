@@ -1,8 +1,8 @@
 import { Router } from 'express';
 import { viewsController } from '../controllers/views.controller.js';
 import { validate } from '../middlewares/validate.js';
-import { serviceQuerySchema } from '../validators/service.schema.js';
-import { reservationQuerySchema, reservationIdParams } from '../validators/reservation.schema.js';
+import { serviceQuerySchema } from '../validations/service.schema.js';
+import { reservationQuerySchema, reservationIdParams } from '../validations/reservation.schema.js';
 
 const router = Router();
 

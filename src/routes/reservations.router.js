@@ -9,7 +9,7 @@ import {
   reservationServiceParams,
   addServiceSchema,
   quantitySchema,
-} from '../validators/reservation.schema.js';
+} from '../validations/reservation.schema.js';
 
 const router = Router();
 

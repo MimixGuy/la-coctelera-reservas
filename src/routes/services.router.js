@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import { serviceController } from '../controllers/service.controller.js';
 import { validate } from '../middlewares/validate.js';
-import { serviceCreateSchema, serviceUpdateSchema, serviceIdParams, serviceQuerySchema } from '../validators/service.schema.js';
+import { serviceCreateSchema, serviceUpdateSchema, serviceIdParams, serviceQuerySchema } from '../validations/service.schema.js';
 
 const router = Router();
 
